@@ -6,6 +6,7 @@ Streamlit Metro Energy & Power Explorer
 - GROQ Chatbot with chat-style UI
 """
 
+import os
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -20,6 +21,7 @@ import matplotlib.pyplot as plt
 from groq import Groq
 import json
 from fpdf import FPDF
+
 
 # ---------------------------------------------------------------------
 # إعداد الصفحة
@@ -1515,4 +1517,5 @@ if st.button("Generate PDF Report"):
         data=pdf_bytes,
         file_name="metro_report.pdf",
         mime="application/pdf",
+
     )
