@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+openpyxl
+plotly
+folium
+streamlit-folium
+seaborn
+matplotlib
+groq
+fpdf2
